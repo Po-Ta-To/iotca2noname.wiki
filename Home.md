@@ -1,25 +1,4 @@
-		
 
-
-
-Date of Submission:
-22 Aug 2017
-Prepared for:
-Dora
-Class:
-DIT/FT/3A/41
-Submitted by:
-
-
-Student ID
-Name
-1514531
-Gabriella Sussman
-1529731
-Tan Yong Wee
-1551693
-Weng Zhi Wei
-
 Table of Contents
 
 Section 1
